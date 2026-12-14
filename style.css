@@ -5,11 +5,24 @@ body{
     margin: 0;
     color: #fff;
 }
+.linea {
+    text-decoration: none;
+    color: #fff;
 
+}
+.linea-2 {
+    text-decoration: none;
+    color: #fff;
+}
+.linea-3 {
+    text-decoration: none;
+    color: #fff;
+}
 header {
     width: 100%;
     color: #fff;
     border-bottom: 2px solid #fff;
+    text-decoration: none;
 }
 
 nav ul {
@@ -32,7 +45,7 @@ section {
     margin-bottom: 16px;
 }
 
-section div {
+section figure {
     flex: 1 1 220px;
     max-width: 260px;
 }
@@ -43,11 +56,23 @@ img {
     height: auto;
     object-fit: cover;
 }
-div{
+
+article{
 border: 2px solid #fff;
 color: #fff;
 }
 body {
     background-color: #141618;
     font-family: Arial, sans-serif;
+}
+.go{
+    width: 200px;
+}
+.estadisticas{
+    border-color: #fff;
+    list-style: none;
+    text-align: left;
+}
+.lado{
+    align-items: start;
 }
