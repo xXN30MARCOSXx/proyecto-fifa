@@ -76,3 +76,12 @@ body {
 .lado{
     align-items: start;
 }
+body {
+  font-size: 16px;
+}
+
+@media (min-width: 768px) {
+  body {
+    font-size: 18px;
+  }
+}
